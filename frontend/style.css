@@ -1,0 +1,26 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background: #f3f6fb; color: #182230; }
+header { background: #203864; color: white; text-align: center; padding: 28px 16px; }
+header h1 { margin: 0 0 8px; }
+main { max-width: 950px; margin: 24px auto; padding: 0 16px; display: grid; gap: 20px; }
+.panel { background: white; padding: 22px; border-radius: 12px; box-shadow: 0 3px 12px #00000012; }
+h2 { margin-top: 0; }
+form { display: grid; gap: 12px; }
+label { display: grid; gap: 6px; font-weight: bold; }
+input, select, textarea { width: 100%; padding: 11px; border: 1px solid #cbd5e1; border-radius: 7px; font: inherit; }
+button { border: 0; padding: 11px 16px; border-radius: 7px; background: #2563eb; color: white; font-weight: bold; cursor: pointer; }
+button.secondary { background: #64748b; }
+.list-heading { display: flex; align-items: center; justify-content: space-between; }
+.requests { display: grid; gap: 12px; }
+.request-card { border: 1px solid #e2e8f0; padding: 16px; border-radius: 9px; }
+.request-card h3 { margin: 0 0 8px; }
+.meta { color: #64748b; font-size: 13px; }
+.status { display: inline-block; padding: 4px 9px; border-radius: 20px; background: #fff7cc; font-size: 12px; font-weight: bold; }
+.actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+.actions button { font-size: 12px; padding: 8px 10px; }
+.reject { background: #dc2626; }
+.approve { background: #15803d; }
+footer { text-align: center; padding: 22px; }
+footer a { color: #2563eb; }
+#message { color: #15803d; }
+@media (min-width: 760px) { main { grid-template-columns: 1fr 1.2fr; align-items: start; } }

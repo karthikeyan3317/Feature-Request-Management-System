@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feature Request Management</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Feature Request Management</h1>
+    <p>Share ideas. Track progress. Improve together.</p>
+  </header>
+  <main>
+    <section class="panel">
+      <h2>Submit a feature request</h2>
+      <form id="requestForm">
+        <label>Your name<input id="requesterName" placeholder="Your name"></label>
+        <label>Request title<input id="title" required placeholder="Short idea title"></label>
+        <label>Category<select id="category"><option>UI/UX</option><option>Security</option><option>Performance</option><option>New Feature</option><option>Other</option></select></label>
+        <label>Description<textarea id="description" required rows="4" placeholder="Explain your idea"></textarea></label>
+        <button type="submit">Submit Request</button>
+      </form>
+      <p id="message"></p>
+    </section>
+    <section class="panel">
+      <div class="list-heading"><h2>All Requests</h2><button class="secondary" id="refreshBtn">Refresh</button></div>
+      <div id="requests" class="requests"></div>
+    </section>
+  </main>
+  <footer><a href="http://localhost:8080/swagger-ui/index.html" target="_blank">Open API Swagger UI</a></footer>
+  <script src="app.js"></script>
+</body>
+</html>
